@@ -1,0 +1,100 @@
+{
+  "character": "<char>",
+  "trace": "output/trace/<char>",
+  "out": "rigs/<char>_traced",
+  "view": "front",
+  "rig": {
+    "axis": 280,
+    "ground": 548,
+    "height": 430,
+    "canvas": [
+      560,
+      600
+    ]
+  },
+  "joints": {
+    "hair_tip": 0,
+    "hair_root": 1,
+    "neck": 2,
+    "shoulder_left": 3,
+    "shoulder_right": 4,
+    "elbow_left": 7,
+    "elbow_right": 8,
+    "wrist_left": 10,
+    "wrist_right": 11,
+    "pelvis": 13,
+    "hip_left": 16,
+    "hip_right": 17,
+    "knee_left": 19,
+    "knee_right": 18,
+    "ankle_left": 21,
+    "ankle_right": 20
+  },
+  "pieces": {
+    "body": {
+      "source": "body_front",
+      "fit": "chamfer_symmetric",
+      "center_between": [
+        "neck",
+        "hip_left"
+      ],
+      "scale_range": [
+        0.9,
+        2.4
+      ]
+    },
+    "head": {
+      "source": "head_front",
+      "fit": "chamfer_symmetric",
+      "top_align": true,
+      "scale_range": [
+        1.2,
+        2.4
+      ]
+    },
+    "arm_left": {
+      "source": "arm_left",
+      "fit": "markers",
+      "markers": {
+        "0": "shoulder_left",
+        "1": "elbow_left",
+        "2": "wrist_left"
+      }
+    },
+    "leg_left": {
+      "source": "leg_left",
+      "fit": "markers",
+      "half": "left",
+      "markers": {
+        "0": "hip_left",
+        "2": "knee_left"
+      },
+      "extra_joints": {
+        "ankle": "ankle_left"
+      }
+    },
+    "arm_right": {
+      "mirror_of": "arm_left"
+    },
+    "leg_right": {
+      "mirror_of": "leg_left"
+    }
+  },
+  "z_order": [
+    "leg_left",
+    "leg_right",
+    "body",
+    "head",
+    "arm_left",
+    "arm_right"
+  ],
+  "front_z_order": [
+    "leg_left",
+    "leg_right",
+    "body",
+    "head",
+    "arm_left",
+    "arm_right"
+  ],
+  "notes": "Joint indices below are Cừu values — re-read them from annotate_joints.js output for the new sheet. Marker indices refer to the part crop joints."
+}

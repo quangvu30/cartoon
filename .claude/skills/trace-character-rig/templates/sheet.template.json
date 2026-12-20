@@ -1,0 +1,86 @@
+{
+  "character": "<char>",
+  "source": "assets/<char>.png",
+  "notes": "Copied from the Cừu sheet. Replace layout regions with bands measured on a grid overlay; names must match the drawing order left->right. Knobs: .claude/skills/trace-character-rig/references/config.md",
+  "upscale": 2,
+  "ink": {
+    "lumaMax": 110,
+    "lumaWeak": 150,
+    "weakSatMin": 0.12,
+    "weakHues": [
+      [
+        0,
+        45
+      ],
+      [
+        345,
+        360
+      ]
+    ],
+    "blobK": 1.9,
+    "closeRadius": 2,
+    "inkSatMin": 0.15
+  },
+  "overlay": {
+    "satMin": 0.25,
+    "hueRanges": [
+      [
+        165,
+        215
+      ],
+      [
+        285,
+        335
+      ]
+    ],
+    "grow": 3,
+    "jointErode": 3
+  },
+  "paper": "#FFF8E6",
+  "layout": [
+    {
+      "kind": "view",
+      "region": [
+        60,
+        378,
+        2620,
+        500
+      ],
+      "names": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ],
+      "mergeGap": 30
+    },
+    {
+      "kind": "part",
+      "region": [
+        60,
+        1008,
+        2620,
+        166
+      ],
+      "names": [
+        "head_front",
+        "head_back",
+        "head_left",
+        "head_right",
+        "body_front",
+        "body_back",
+        "body_left",
+        "body_right",
+        "arm_left",
+        "arm_right",
+        "arm_left_side",
+        "arm_right_side",
+        "leg_left",
+        "leg_right",
+        "leg_left_side",
+        "leg_right_side"
+      ],
+      "mergeGap": 6
+    }
+  ]
+}
